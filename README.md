@@ -1,3 +1,5 @@
+
+
 # 类宝可梦自动战斗 RPG
 
 独立开发的 2D 单机怪物收集 RPG，使用 Unity（2D）与 C# 制作。
@@ -6,7 +8,7 @@
 
 ## 实机演示
 
-https://github.com/user-attachments/assets/6408d7c5-4c31-4f58-b4aa-bb322a6e8046
+https://github.com/user-attachments/assets/e6f46550-833c-4358-9e1a-b30ed1c21f9c
 
 ## 整体玩法循环
 
